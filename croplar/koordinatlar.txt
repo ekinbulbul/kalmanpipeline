@@ -1,0 +1,16 @@
+# Kaynak görüntü: s_image.png
+# Görüntü boyutu: 1152x648
+# Toplam crop: 3
+#
+# dosya_adi             x      y      w      h
+crop_1_1.png               250     30      143     203
+crop_2_1.png               385     27      222     157
+crop_3_1.png               384     174     388     261
+crop_1_3.png               123     115     231     202
+crop_2_3.png               344     75      238     82
+crop_3_3.png               345     146     328     144
+crop_4_3.png               664     114     163     125
+crop_1_4.png               301     170     339     221
+crop_2_4.png               409     51      240     128
+crop_3_4.png               82      143     228     187
+crop_4_4.png               301     93      118     85
