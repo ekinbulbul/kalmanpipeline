@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <job>
+      <id>3801696</id>
+      <size>1</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker></bugtracker>
+      <created>2026-03-31 10:35:12.692032+00:00</created>
+      <updated>2026-03-31 10:45:09.694835+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>0</stop_frame>
+      <frame_filter></frame_filter>
+      <segments>
+        <segment>
+          <id>3800711</id>
+          <start>0</start>
+          <stop>0</stop>
+          <url>https://app.cvat.ai/api/jobs/3801696/dataset/export/api/jobs/3801696</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>blbl.ekinsu@gmail.com</username>
+        <email>blbl.ekinsu@gmail.com</email>
+      </owner>
+      <assignee></assignee>
+      <labels>
+        <label>
+          <name>4</name>
+          <color>#fa32b7</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>5</name>
+          <color>#3df53d</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </job>
+    <dumped>2026-03-31 10:45:22.167914+00:00</dumped>
+  </meta>
+  <image id="0" name="4_image.png" width="1152" height="648">
+    <box label="4" source="manual" occluded="0" xtl="87.90" ytl="148.64" xbr="306.04" ybr="326.14" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="306.04" ytl="98.38" xbr="414.04" ybr="174.30" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="309.25" ytl="175.37" xbr="638.59" ybr="387.09" z_order="0">
+    </box>
+    <box label="4" source="manual" occluded="0" xtl="412.97" ytl="53.47" xbr="643.94" ybr="172.16" z_order="0">
+    </box>
+  </image>
+</annotations>
